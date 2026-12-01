@@ -8,6 +8,8 @@ Site vitrine statique de DIGITECH, agence spécialisée dans la digitalisation d
 
 Le site présente les services, la méthode de travail, les réalisations, l'équipe, les informations de contact et les pages légales. Il est disponible en français et en anglais.
 
+**En ligne :** [digitechagence.netlify.app](https://digitechagence.netlify.app/) · **Fiche du projet :** [dev-chris06.github.io/projets/digitech.html](https://dev-chris06.github.io/projets/digitech.html)
+
 ## Structure des fichiers
 
 ```text
@@ -53,4 +55,4 @@ https://formspree.io/f/mwvdjwwq
 
 ## Hébergement
 
-Hébergement prévu sur Netlify.
+Hébergé sur Netlify. La redirection `_redirects` renvoie les adresses inconnues vers la page 404.
